@@ -74,7 +74,7 @@ deepdiff==8.6.2
     # via eo3 (setup.py)
 defusedxml==0.7.1
     # via eo3 (setup.py)
-docutils==0.21.2
+docutils==0.23.1
     # via
     #   sphinx
     #   sphinx-rtd-theme
